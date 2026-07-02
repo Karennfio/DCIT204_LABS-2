@@ -178,9 +178,11 @@ After completing this lab, you should be able to:
 * Use Git and GitHub for version control.
 
 ---
-
+Name: Karen 
+ID : 22412473
+DCIT 204 lab 2 submission 
 ## Best of Luck!
 
 Take your time, write clean code, test your programs thoroughly, and remember:
 
-> **Correctness first, then readability, then efficiency.**
+> **Correctness first, then readability, then efficiency.** 
